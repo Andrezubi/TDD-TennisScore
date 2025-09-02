@@ -171,12 +171,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "d9bb2aace2f3ccad8c3eccf5b10288ad982cba82",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-02T04:28:54.000Z",
       "message": "feat : Jugador 2 anoto 3 puntos y jugador 1 anoto 0",
-      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/HEAD"
+      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/d9bb2aace2f3ccad8c3eccf5b10288ad982cba82"
     },
     "stats": {
       "total": 9,
@@ -186,6 +186,25 @@
     },
     "coverage": 100,
     "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-02T04:33:27.000Z",
+      "message": "feat: Jugador 2 anoto 4 puntos y jugador 1 anoto 0",
+      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/HEAD"
+    },
+    "stats": {
+      "total": 10,
+      "additions": 10,
+      "deletions": 0,
+      "date": "2025-09-02"
+    },
+    "coverage": 100,
+    "test_count": 10,
     "failed_tests": 0,
     "conclusion": "success"
   }
