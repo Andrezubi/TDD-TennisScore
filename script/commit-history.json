@@ -247,12 +247,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "57ade1ca2c6848da4cde262e9d589f4ae5d8352e",
     "author": "Andres Zubieta",
     "commit": {
       "date": "2025-09-02T05:10:02.000Z",
       "message": "feat: cuando jugador 2 anota en deuce muestra su ventaja",
-      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/HEAD"
+      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/57ade1ca2c6848da4cde262e9d589f4ae5d8352e"
     },
     "stats": {
       "total": 14,
@@ -262,6 +262,25 @@
     },
     "coverage": 94.44,
     "test_count": 13,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Andres Zubieta",
+    "commit": {
+      "date": "2025-09-02T05:13:43.000Z",
+      "message": "pruebas adicionales de codigo sin cambios al codigo",
+      "url": "https://github.com/Andrezubi/TDD-TennisScore/commit/HEAD"
+    },
+    "stats": {
+      "total": 36,
+      "additions": 36,
+      "deletions": 0,
+      "date": "2025-09-02"
+    },
+    "coverage": 97.22,
+    "test_count": 16,
     "failed_tests": 0,
     "conclusion": "success"
   }

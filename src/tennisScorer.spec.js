@@ -97,4 +97,40 @@ it("Estando en Deuce Jugador 2 Anota ", () => {
     scorer.player2Scores();
     expect(scorer.showScore()).toEqual("Advantage for 2");
   });
+  it("Estando en advantage jugador 2 anota ", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+     scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 2");
+  });
+  it("Estando en advantage jugador 1 anota ", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    expect(scorer.showScore()).toEqual("Game for Player 1");
+  });
+  it("Estando el 1 en advantage el jugador 2 anota ", () => {
+    const scorer = new TennisScorer();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player2Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player1Scores();
+    scorer.player2Scores();
+    expect(scorer.showScore()).toEqual("Deuce");
+  });
 });
