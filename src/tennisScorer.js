@@ -40,6 +40,8 @@ class TennisScorer {
       return "Game for Player 2"
     } else if(this.player2Points+1 === this.player1Points){
       return "Advantage for 1"
+    } else if(this.player1Points+1 === this.player2Points){
+      return "Advantage for 2"
     }
     return p1+" xd "+p2;
   }
